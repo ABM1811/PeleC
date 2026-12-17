@@ -1,0 +1,439 @@
+Initializing AMReX (26.12-30-g20030e849b21)...
+Initializing SUNDIALS with 1 threads...
+SUNDIALS initialized.
+AMReX (26.12-30-g20030e849b21) initialized
+
+Starting run at 04:03:11 UTC on 2026-12-17.
+Successfully read inputs file ... 
+
+PeleC git hash: v1.0.0-51-g4693c5e-dirty
+AMReX git hash: 26.12-30-g20030e84
+PelePhysics git hash: v1.0.0-103-ga190398a
+SUNDIALS git hash: v7.9.0
+
+0 Advected Variables: 
+
+9 Species: 
+H2  O2  H2O  H  O  OH  HO2  H2O2  N2  
+0 Auxiliary Variables: 
+
+Initializing EB2
+Successfully read inputs file ... 
+Starting to call amrex_probinit ... 
+13 variables found in PMF file
+921 data lines found in PMF file
+Successfully run amrex_probinit
+Creating ReactorBase instance: ReactorRK64
+Initializing the data at level 0
+Done initializing level 0 data 
+...estimated hydro-limited timestep at level 0: 5.167729967e-08
+PeleC::estTimeStep (hydro-limited) at level 0:  estdt = 5.167729967e-08
+grid_places() time: 0.011810237 new finest: 1
+Creating ReactorBase instance: ReactorRK64
+Initializing the data at level 1
+Done initializing level 1 data 
+Now regridding at level lbase = 0
+grid_places() time: 0.009176313 new finest: 1
+Creating ReactorBase instance: ReactorRK64
+Initializing the data at level 1
+Done initializing level 1 data 
+STEP = 0 TIME = 0 : REGRID  with lbase = 0
+  Level 1   1 grids  4096 cells  6.25 % of domain
+
+... Initializing reactions, using interval dt = 5.167729967e-09
+
+TIME = 0 MASS        = 0.0002667444166
+TIME = 0 XMOM        = 0
+TIME = 0 YMOM        = 0
+TIME = 0 ZMOM        = 0.01137969386
+TIME = 0 RHO*e       = -497092.0648
+TIME = 0 RHO*K       = 0.3959896537
+TIME = 0 RHO*E       = -497091.6688
+TIME = 0 FUEL PROD   = 0
+
+TIME = 0 density     MIN = 0.00023009204    MAX = 0.0010296908   
+TIME = 0 x_velocity  MIN = 0                MAX = 0              
+TIME = 0 y_velocity  MIN = 0                MAX = 0              
+TIME = 0 z_velocity  MIN = 22.633602        MAX = 101.28822      
+TIME = 0 eint_e      MIN = -4.4732875e+09   MAX = -9.705274e+08  
+TIME = 0 Temp        MIN = 298              MAX = 1426.0007      
+TIME = 0 pressure    MIN = 1013250          MAX = 1096142.5      
+TIME = 0 massfrac    MIN = -3.2612417e-13   MAX = 0.75974231     
+TIME = 0 sumYminus1  MIN = -4.4408921e-16   MAX = 4.4408921e-16  
+TIME = 0 HO2         MIN = -1.0508698e-13   MAX = 0.00023329512  
+TIME = 0 H2O         MIN = 1.5139945e-24    MAX = 0.10366847     
+... Initializing reactions, using interval dt = 2.583864983e-09
+INITIAL GRIDS 
+  Level 0   2 grids  8192 cells  100 % of domain
+            smallest grid: 8 x 8 x 64  biggest grid: 8 x 8 x 64
+  Level 1   1 grids  4096 cells  6.25 % of domain
+
+...estimated hydro-limited timestep at level 0: 5.167729967e-08
+PeleC::estTimeStep (hydro-limited) at level 0:  estdt = 5.167729967e-08
+...estimated hydro-limited timestep at level 1: 2.587241845e-08
+PeleC::estTimeStep (hydro-limited) at level 1:  estdt = 2.587241845e-08
+[Level 0 step 1] ADVANCE at time 0 with dt = 5.167729967e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 5.167729967e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 5.167729967e-09
+[Level 0 step 1] Advanced 8192 cells
+[Level 1 step 1] ADVANCE at time 0 with dt = 2.583864983e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 2.583864983e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 2.583864983e-09
+[Level 1 step 1] Advanced 4096 cells
+[Level 1 step 2] ADVANCE at time 2.583864983e-09 with dt = 2.583864983e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 2.583864983e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 2.583864983e-09
+[Level 1 step 2] Advanced 4096 cells
+PeleC::reflux() at level 0 : time = 0.001235577
+
+TIME = 5.167729967e-09 MASS        = 0.0002667444166
+TIME = 5.167729967e-09 XMOM        = -1.287420997e-26
+TIME = 5.167729967e-09 YMOM        = -4.406319226e-22
+TIME = 5.167729967e-09 ZMOM        = 0.01137969354
+TIME = 5.167729967e-09 RHO*e       = -497092.0648
+TIME = 5.167729967e-09 RHO*K       = 0.3959892834
+TIME = 5.167729967e-09 RHO*E       = -497091.6688
+TIME = 5.167729967e-09 FUEL PROD   = 0
+
+TIME = 5.167729967e-09 density     MIN = 0.00023009204    MAX = 0.0010296908   
+TIME = 5.167729967e-09 x_velocity  MIN = -0.0066100878    MAX = 0.0071810027   
+TIME = 5.167729967e-09 y_velocity  MIN = -0.006139776     MAX = 0.0059624335   
+TIME = 5.167729967e-09 z_velocity  MIN = 22.633735        MAX = 101.28822      
+TIME = 5.167729967e-09 eint_e      MIN = -4.4732989e+09   MAX = -9.7052757e+08 
+TIME = 5.167729967e-09 Temp        MIN = 298.00035        MAX = 1426.0007      
+TIME = 5.167729967e-09 pressure    MIN = 1013223.6        MAX = 1024332.6      
+TIME = 5.167729967e-09 massfrac    MIN = -3.2571306e-13   MAX = 0.75974232     
+TIME = 5.167729967e-09 sumYminus1  MIN = -3.3306691e-16   MAX = 4.4408921e-16  
+TIME = 5.167729967e-09 HO2         MIN = -1.048665e-13    MAX = 0.000233297    
+TIME = 5.167729967e-09 H2O         MIN = 1.5139946e-24    MAX = 0.10366847     
+
+[STEP 1] Coarse TimeStep time: 1.77561387
+[STEP 1] FAB kilobyte spread across MPI nodes: [52491 ... 52491]
+
+STEP = 1 TIME = 5.167729967e-09 DT = 5.167729967e-09
+
+...estimated hydro-limited timestep at level 0: 5.167729962e-08
+PeleC::estTimeStep (hydro-limited) at level 0:  estdt = 5.167729962e-08
+...estimated hydro-limited timestep at level 1: 2.587242011e-08
+PeleC::estTimeStep (hydro-limited) at level 1:  estdt = 2.587242011e-08
+PeleC::compute_new_dt : limiting dt at level 0
+ ... new dt computed: 5.167729962e-08
+ ... but limiting to: 5.684502963e-09 = 1.1 * 5.167729967e-09
+PeleC::compute_new_dt : limiting dt at level 1
+ ... new dt computed: 2.587242011e-08
+ ... but limiting to: 2.842251482e-09 = 1.1 * 2.583864983e-09
+[Level 0 step 2] ADVANCE at time 5.167729967e-09 with dt = 5.684502963e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 5.684502963e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 5.684502963e-09
+[Level 0 step 2] Advanced 8192 cells
+[Level 1 step 3] ADVANCE at time 5.167729967e-09 with dt = 2.842251482e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 2.842251482e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 2.842251482e-09
+[Level 1 step 3] Advanced 4096 cells
+[Level 1 step 4] ADVANCE at time 8.009981448e-09 with dt = 2.842251482e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 2.842251482e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 2.842251482e-09
+[Level 1 step 4] Advanced 4096 cells
+PeleC::reflux() at level 0 : time = 0.001029537
+
+TIME = 1.085223293e-08 MASS        = 0.0002667444166
+TIME = 1.085223293e-08 XMOM        = 1.962938368e-25
+TIME = 1.085223293e-08 YMOM        = -2.056252772e-21
+TIME = 1.085223293e-08 ZMOM        = 0.01137969318
+TIME = 1.085223293e-08 RHO*e       = -497092.0648
+TIME = 1.085223293e-08 RHO*K       = 0.3959888804
+TIME = 1.085223293e-08 RHO*E       = -497091.6688
+TIME = 1.085223293e-08 FUEL PROD   = 0
+
+TIME = 1.085223293e-08 density     MIN = 0.00023009204    MAX = 0.0010296908   
+TIME = 1.085223293e-08 x_velocity  MIN = -0.048534431     MAX = 0.052071646    
+TIME = 1.085223293e-08 y_velocity  MIN = -0.045470617     MAX = 0.042153092    
+TIME = 1.085223293e-08 z_velocity  MIN = 22.633855        MAX = 101.28822      
+TIME = 1.085223293e-08 eint_e      MIN = -4.473314e+09    MAX = -9.7052775e+08 
+TIME = 1.085223293e-08 Temp        MIN = 298.00035        MAX = 1426.0007      
+TIME = 1.085223293e-08 pressure    MIN = 1013195.2        MAX = 1024336.5      
+TIME = 1.085223293e-08 massfrac    MIN = -3.2526084e-13   MAX = 0.75974233     
+TIME = 1.085223293e-08 sumYminus1  MIN = -3.3306691e-16   MAX = 4.4408921e-16  
+TIME = 1.085223293e-08 HO2         MIN = -1.0462397e-13   MAX = 0.00023329901  
+TIME = 1.085223293e-08 H2O         MIN = 1.5139947e-24    MAX = 0.10366847     
+
+[STEP 2] Coarse TimeStep time: 1.634889066
+[STEP 2] FAB kilobyte spread across MPI nodes: [52491 ... 52491]
+
+STEP = 2 TIME = 1.085223293e-08 DT = 5.684502963e-09
+
+...estimated hydro-limited timestep at level 0: 5.167729957e-08
+PeleC::estTimeStep (hydro-limited) at level 0:  estdt = 5.167729957e-08
+...estimated hydro-limited timestep at level 1: 2.587242196e-08
+PeleC::estTimeStep (hydro-limited) at level 1:  estdt = 2.587242196e-08
+PeleC::compute_new_dt : limiting dt at level 0
+ ... new dt computed: 5.167729957e-08
+ ... but limiting to: 6.25295326e-09 = 1.1 * 5.684502963e-09
+PeleC::compute_new_dt : limiting dt at level 1
+ ... new dt computed: 2.587242196e-08
+ ... but limiting to: 3.12647663e-09 = 1.1 * 2.842251482e-09
+Now regridding at level lbase = 0
+grid_places() time: 0.002630647 new finest: 1
+Creating ReactorBase instance: ReactorRK64
+STEP = 2 TIME = 1.085223293e-08 : REGRID  with lbase = 0
+  Level 1   1 grids  4096 cells  6.25 % of domain
+
+[Level 0 step 3] ADVANCE at time 1.085223293e-08 with dt = 6.25295326e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 6.25295326e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 6.25295326e-09
+[Level 0 step 3] Advanced 8192 cells
+[Level 1 step 5] ADVANCE at time 1.085223293e-08 with dt = 3.12647663e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 3.12647663e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 3.12647663e-09
+[Level 1 step 5] Advanced 4096 cells
+[Level 1 step 6] ADVANCE at time 1.397870956e-08 with dt = 3.12647663e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 3.12647663e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 3.12647663e-09
+[Level 1 step 6] Advanced 4096 cells
+PeleC::reflux() at level 0 : time = 0.000946497
+
+TIME = 1.710518619e-08 MASS        = 0.0002667444166
+TIME = 1.710518619e-08 XMOM        = -1.903565541e-24
+TIME = 1.710518619e-08 YMOM        = 3.275384184e-21
+TIME = 1.710518619e-08 ZMOM        = 0.01137969278
+TIME = 1.710518619e-08 RHO*e       = -497092.0648
+TIME = 1.710518619e-08 RHO*K       = 0.3959884434
+TIME = 1.710518619e-08 RHO*E       = -497091.6688
+TIME = 1.710518619e-08 FUEL PROD   = 0
+
+TIME = 1.710518619e-08 density     MIN = 0.00023009204    MAX = 0.0010296908   
+TIME = 1.710518619e-08 x_velocity  MIN = -0.13473284      MAX = 0.14371674     
+TIME = 1.710518619e-08 y_velocity  MIN = -0.12594337      MAX = 0.11570861     
+TIME = 1.710518619e-08 z_velocity  MIN = 22.633982        MAX = 101.28822      
+TIME = 1.710518619e-08 eint_e      MIN = -4.4733315e+09   MAX = -9.7052796e+08 
+TIME = 1.710518619e-08 Temp        MIN = 298.00035        MAX = 1426.0007      
+TIME = 1.710518619e-08 pressure    MIN = 1013165          MAX = 1024340.7      
+TIME = 1.710518619e-08 massfrac    MIN = -3.2476339e-13   MAX = 0.75974234     
+TIME = 1.710518619e-08 sumYminus1  MIN = -4.4408921e-16   MAX = 2.220446e-16   
+TIME = 1.710518619e-08 HO2         MIN = -1.0435719e-13   MAX = 0.00023330118  
+TIME = 1.710518619e-08 H2O         MIN = 1.5139948e-24    MAX = 0.10366847     
+
+[STEP 3] Coarse TimeStep time: 1.689994947
+[STEP 3] FAB kilobyte spread across MPI nodes: [52491 ... 52491]
+
+STEP = 3 TIME = 1.710518619e-08 DT = 6.25295326e-09
+
+...estimated hydro-limited timestep at level 0: 5.167729951e-08
+PeleC::estTimeStep (hydro-limited) at level 0:  estdt = 5.167729951e-08
+...estimated hydro-limited timestep at level 1: 2.587242404e-08
+PeleC::estTimeStep (hydro-limited) at level 1:  estdt = 2.587242404e-08
+PeleC::compute_new_dt : limiting dt at level 0
+ ... new dt computed: 5.167729951e-08
+ ... but limiting to: 6.878248586e-09 = 1.1 * 6.25295326e-09
+PeleC::compute_new_dt : limiting dt at level 1
+ ... new dt computed: 2.587242404e-08
+ ... but limiting to: 3.439124293e-09 = 1.1 * 3.12647663e-09
+[Level 0 step 4] ADVANCE at time 1.710518619e-08 with dt = 6.878248586e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 6.878248586e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 6.878248586e-09
+[Level 0 step 4] Advanced 8192 cells
+[Level 1 step 7] ADVANCE at time 1.710518619e-08 with dt = 3.439124293e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 3.439124293e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 3.439124293e-09
+[Level 1 step 7] Advanced 4096 cells
+[Level 1 step 8] ADVANCE at time 2.054431048e-08 with dt = 3.439124293e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 3.439124293e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 3.439124293e-09
+[Level 1 step 8] Advanced 4096 cells
+PeleC::reflux() at level 0 : time = 0.000977053
+
+TIME = 2.398343478e-08 MASS        = 0.0002667444166
+TIME = 2.398343478e-08 XMOM        = -2.549396497e-24
+TIME = 2.398343478e-08 YMOM        = -6.303725605e-21
+TIME = 2.398343478e-08 ZMOM        = 0.01137969235
+TIME = 2.398343478e-08 RHO*e       = -497092.0648
+TIME = 2.398343478e-08 RHO*K       = 0.3959879733
+TIME = 2.398343478e-08 RHO*E       = -497091.6688
+TIME = 2.398343478e-08 FUEL PROD   = 0
+
+TIME = 2.398343478e-08 density     MIN = 0.00023009204    MAX = 0.0010296908   
+TIME = 2.398343478e-08 x_velocity  MIN = -0.27562771      MAX = 0.29247887     
+TIME = 2.398343478e-08 y_velocity  MIN = -0.25662202      MAX = 0.23472945     
+TIME = 2.398343478e-08 z_velocity  MIN = 22.634111        MAX = 101.28822      
+TIME = 2.398343478e-08 eint_e      MIN = -4.4733517e+09   MAX = -9.7052818e+08 
+TIME = 2.398343478e-08 Temp        MIN = 298.00035        MAX = 1426.0007      
+TIME = 2.398343478e-08 pressure    MIN = 1013132.8        MAX = 1024345.2      
+TIME = 2.398343478e-08 massfrac    MIN = -3.2421619e-13   MAX = 0.75974235     
+TIME = 2.398343478e-08 sumYminus1  MIN = -3.3306691e-16   MAX = 4.4408921e-16  
+TIME = 2.398343478e-08 HO2         MIN = -1.0406372e-13   MAX = 0.00023330349  
+TIME = 2.398343478e-08 H2O         MIN = 1.5139949e-24    MAX = 0.10366847     
+
+[STEP 4] Coarse TimeStep time: 1.648354562
+[STEP 4] FAB kilobyte spread across MPI nodes: [52491 ... 52491]
+
+STEP = 4 TIME = 2.398343478e-08 DT = 6.878248586e-09
+
+...estimated hydro-limited timestep at level 0: 5.167729944e-08
+PeleC::estTimeStep (hydro-limited) at level 0:  estdt = 5.167729944e-08
+...estimated hydro-limited timestep at level 1: 2.587242639e-08
+PeleC::estTimeStep (hydro-limited) at level 1:  estdt = 2.587242639e-08
+PeleC::compute_new_dt : limiting dt at level 0
+ ... new dt computed: 5.167729944e-08
+ ... but limiting to: 7.566073444e-09 = 1.1 * 6.878248586e-09
+PeleC::compute_new_dt : limiting dt at level 1
+ ... new dt computed: 2.587242639e-08
+ ... but limiting to: 3.783036722e-09 = 1.1 * 3.439124293e-09
+Now regridding at level lbase = 0
+grid_places() time: 0.002740521 new finest: 1
+Creating ReactorBase instance: ReactorRK64
+STEP = 4 TIME = 2.398343478e-08 : REGRID  with lbase = 0
+  Level 1   1 grids  4096 cells  6.25 % of domain
+
+[Level 0 step 5] ADVANCE at time 2.398343478e-08 with dt = 7.566073444e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 7.566073444e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 7.566073444e-09
+[Level 0 step 5] Advanced 8192 cells
+[Level 1 step 9] ADVANCE at time 2.398343478e-08 with dt = 3.783036722e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 3.783036722e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 3.783036722e-09
+[Level 1 step 9] Advanced 4096 cells
+[Level 1 step 10] ADVANCE at time 2.77664715e-08 with dt = 3.783036722e-09
+SDC iteration 1 of 2.
+... Computing diffusion terms at t^(n)
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,1)
+... Computing reactions for dt = 3.783036722e-09
+SDC iteration 2 of 2.
+... Computing Godunov hydro advance
+... Computing diffusion terms at t^(n+1,2)
+... Computing reactions for dt = 3.783036722e-09
+[Level 1 step 10] Advanced 4096 cells
+PeleC::reflux() at level 0 : time = 0.001164843
+
+TIME = 3.154950822e-08 MASS        = 0.0002667444166
+TIME = 3.154950822e-08 XMOM        = -1.389404935e-25
+TIME = 3.154950822e-08 YMOM        = 5.775184174e-22
+TIME = 3.154950822e-08 ZMOM        = 0.01137969186
+TIME = 3.154950822e-08 RHO*e       = -497092.0648
+TIME = 3.154950822e-08 RHO*K       = 0.3959874745
+TIME = 3.154950822e-08 RHO*E       = -497091.6688
+TIME = 3.154950822e-08 FUEL PROD   = 0
+
+TIME = 3.154950822e-08 density     MIN = 0.00023009204    MAX = 0.0010296908   
+TIME = 3.154950822e-08 x_velocity  MIN = -0.4832017       MAX = 0.51008241     
+TIME = 3.154950822e-08 y_velocity  MIN = -0.44768151      MAX = 0.40826451     
+TIME = 3.154950822e-08 z_velocity  MIN = 22.634221        MAX = 101.28822      
+TIME = 3.154950822e-08 eint_e      MIN = -4.473375e+09    MAX = -9.7052843e+08 
+TIME = 3.154950822e-08 Temp        MIN = 298.00035        MAX = 1426.0008      
+TIME = 3.154950822e-08 pressure    MIN = 1013098.7        MAX = 1024349.9      
+TIME = 3.154950822e-08 massfrac    MIN = -3.2361426e-13   MAX = 0.75974236     
+TIME = 3.154950822e-08 sumYminus1  MIN = -3.3306691e-16   MAX = 4.4408921e-16  
+TIME = 3.154950822e-08 HO2         MIN = -1.037409e-13    MAX = 0.00023330596  
+TIME = 3.154950822e-08 H2O         MIN = 1.5139951e-24    MAX = 0.10366847     
+
+[STEP 5] Coarse TimeStep time: 1.717477223
+[STEP 5] FAB kilobyte spread across MPI nodes: [52491 ... 52491]
+
+STEP = 5 TIME = 3.154950822e-08 DT = 7.566073444e-09
+
+
+Ending run at 04:03:20 UTC on 2026-12-17.
+Run time = 8.744503625
+Run time w/o init = 8.470319912
+Unused ParmParse Variables:
+  [TOP]::pelec.plot_massfrac(nvals = 1)  :: [1]
+
+AMReX (26.12-30-g20030e849b21) finalized
